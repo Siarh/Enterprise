@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetPanel>
+	<Name>MainPanel</Name>
+	<Children>
+		<Item href="res005#xpointer(/WidgetTextView)" />
+		<Item href="res007#xpointer(/WidgetTextView)" />
+	</Children>
+	<BackLayer href="res009#xpointer(/WidgetLayerTiledTexture)" />
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_HIGH</Align>
+			<Size>400</Size>
+			<HighPos>100</HighPos>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_HIGH</Align>
+			<Size>200</Size>
+			<HighPos>100</HighPos>
+		</Y>
+	</Placement>
+	<Visible>false</Visible>
+</WidgetPanel>

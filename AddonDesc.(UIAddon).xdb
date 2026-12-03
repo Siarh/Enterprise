@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<UIAddon>
+	<Name>GoodMod</Name>
+	<AutoStart>true</AutoStart>
+	<ScriptFileRefs>
+		<Item href="scripts/LibDnD.lua" />
+		<Item href="scripts/ScriptLIB.lua" />
+		<Item href="/Mods/SampleCommon/SampleAddonBase.lua" />
+		<Item href="scripts/MainScriptTools/GoodScript.lua" />
+	</ScriptFileRefs>
+	<MainFormId>Main</MainFormId>
+	<Forms>
+		<Item>
+			<Id>Main</Id>
+			<Form href="GUI/MainForm.(WidgetForm).xdb#xpointer(/WidgetForm)" />
+		</Item>
+	</Forms>
+	<visObjects href="" />
+	<texts href="" />
+	<textures href="" />
+	<author>Redview</author>
+	<update>2015-02-06 14:11:42</update>
+</UIAddon>
